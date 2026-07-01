@@ -4,6 +4,8 @@ import { Button } from '@/components/ui/button';
 import { UserCheck, BookOpen, TrendingUp } from 'lucide-react';
 
 export function HeroSection() {
+  const baseUrl = import.meta.env.BASE_URL;
+  
   return (
     <section
       id="home"
@@ -35,14 +37,14 @@ export function HeroSection() {
             transition={{ duration: 0.6, delay: 0.1 }}
           >
             <img
-              src="/logo.png"
+              src={`${baseUrl}logo.png`}
               alt="Edunova Premier International Academy"
               className="h-28 md:h-36 w-auto object-contain mx-auto mb-8 drop-shadow-2xl"
             />
           </motion.div>
 
           <span
-            className="inline-block py-1.5 px-4 rounded-full bg-secondary/15 text-secondary border border-secondary/25 text-xs font-bold tracking-[0.2em] uppercase mb-6"
+            className="inline-block py-1.5 px-4 rounded-full bg-secondary/15 text-secondary border border-secondary/25 text-xs font-bold tracking-[0.2em]uppercase mb-6"
             data-testid="badge-hero-tagline"
           >
             Education Redefined

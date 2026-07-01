@@ -17,6 +17,7 @@ export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [location] = useLocation();
+  const baseUrl = import.meta.env.BASE_URL;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -42,7 +43,7 @@ export function Navbar() {
         <div className="flex items-center justify-between">
           <Link href="/" className="flex items-center gap-3 group" data-testid="link-logo">
             <img
-              src="/logo.png"
+              src={`${baseUrl}logo.png`}
               alt="Edunova Premier International Academy"
               className="h-14 w-auto object-contain"
             />

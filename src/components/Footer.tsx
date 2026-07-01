@@ -4,13 +4,15 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 
 export function Footer() {
+  const baseUrl = import.meta.env.BASE_URL;
+  
   return (
     <footer className="bg-primary text-primary-foreground pt-16 pb-8" data-testid="footer">
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           <div className="space-y-4">
             <div className="inline-block bg-white rounded-xl p-2 shadow-md">
-              <img src="/logo.png" alt="Edunova Premier International Academy" className="h-16 w-auto object-contain" />
+              <img src={`${baseUrl}logo.png`} alt="Edunova Premier International Academy" className="h-16 w-auto object-contain" />
             </div>
             <p className="text-primary-foreground/80 text-sm max-w-xs">
               Education Redefined. A personalized learning academy committed to unlocking every child's potential through individual attention and tailored instruction.
